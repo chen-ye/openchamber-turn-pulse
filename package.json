@@ -8,6 +8,7 @@
   "scripts": {
     "build": "bunx openchamber-guest-bundle --node service/main.ts service/main.js",
     "check": "bunx openchamber-guest-check",
+    "typecheck": "bunx tsc --noEmit",
     "test": "bun test"
   },
   "openchamber": {
